@@ -17,8 +17,6 @@ GitHub Analytics
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,40:312E81,100:06B6D4&height=220&section=header&text=Hey%20There!&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Welcome%20to%20my%20digital%20universe&descAlignY=58&animation=fadeIn" width="100%"/>
-
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Open+Source+Maintainer;Exploring+AI%2C+ML+%26+Data+Science;Turning+Ideas+Into+Reality" alt="Typing SVG"/>
 </a>
